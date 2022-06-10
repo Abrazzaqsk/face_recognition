@@ -11,6 +11,7 @@
 # specific demo. If you have trouble installing it, try any of the other demos that don't require it instead.
 
 # imports
+import utils.session
 import face_recognition
 import cv2
 import time
